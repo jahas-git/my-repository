@@ -1,0 +1,83 @@
+.custom-navbar {
+  background: linear-gradient(90deg, #1e3c72, #2a5298, #4a90e2);
+  transition: all 0.3s ease;
+}
+
+.brand-text {
+  color: #fff !important;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  color: #e0e0e0 !important;
+  font-weight: 500;
+  margin: 0 8px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #fff;
+  transition: width 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link:hover {
+  color: #ffffff !important;
+}
+
+/* Active Link */
+.active-link {
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.active-link::after {
+  width: 100%;
+  background-color: #fff;
+}
+
+/* Dropdown */
+.custom-dropdown .dropdown-menu {
+  background-color: #243b55;
+  border: none;
+  border-radius: 10px;
+}
+
+.custom-dropdown .dropdown-item {
+  color: #e0e0e0;
+  transition: background 0.3s, color 0.3s;
+}
+
+.custom-dropdown .dropdown-item:hover {
+  background: #4a90e2;
+  color: #fff;
+}
+
+/* Logout Button */
+.logout-btn {
+  background: #fff !important;
+  color: #2a5298 !important;
+  font-weight: 600;
+  border-radius: 20px;
+  padding: 5px 15px;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: #f1f1f1 !important;
+  transform: scale(1.05);
+}
+
+
+
